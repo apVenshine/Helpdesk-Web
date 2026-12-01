@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File a Complaint — Barangay Helpdesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="brand-group">
+        <span class="brand-logo" aria-hidden="true">BH</span>
+        <a href="list.html" class="brand">Barangay Helpdesk</a>
+      </div>
+      <div class="nav-links">
+        <a href="list.html">DASHBOARD</a>
+        <a href="list.html" class="active">MY COMPLAINTS</a>
+        <a href="list.html">MY REQUESTS</a>
+        <a href="list.html">PROFILE</a>
+      </div>
+      <div class="user-controls">
+        <span class="user-badge">Juan Dela Cruz (Resident)</span>
+        <a href="list.html" class="btn-sm">LOG OUT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>FILE A COMPLAINT</h1>
+      <p class="page-subtitle">Fields marked <span class="req">*</span> are required.</p>
+    </div>
+
+    <form action="#" method="post" class="form-card">
+      <div class="form-grid">
+        <div>
+          <div class="form-group">
+            <label for="category_id">Category <span class="req" aria-hidden="true">*</span></label>
+            <select id="category_id" name="category_id" required>
+              <option value="">Select a category</option>
+              <option value="1" selected>Noise Complaint</option>
+              <option value="2">Property Dispute</option>
+              <option value="3">Peace and Order</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="complaint_title">Title <span class="req" aria-hidden="true">*</span></label>
+            <input id="complaint_title" name="complaint_title" type="text" maxlength="150" class="input-error" placeholder="e.g. Noise complaint" required aria-describedby="complaint_title-error">
+            <p id="complaint_title-error" class="error-text">* required.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="complaint_description">Description <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="complaint_description" name="complaint_description" rows="4" required placeholder="Describe what happened"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="incident_location">Incident location <span class="req" aria-hidden="true">*</span></label>
+            <input id="incident_location" name="incident_location" type="text" maxlength="255" required placeholder="Purok, street, or landmark">
+          </div>
+
+          <div class="form-group">
+            <label for="incident_date">Incident date <span class="req" aria-hidden="true">*</span></label>
+            <input id="incident_date" name="incident_date" type="date" required>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">SUBMIT COMPLAINT</button>
+            <a href="list.html" class="btn-secondary">CANCEL</a>
+          </div>
+        </div>
+
+        <div class="form-col-right">
+          <h2 class="section-heading">RESPONDENT (OPTIONAL)</h2>
+          <p class="section-note">Leave blank if you do not know who it is.</p>
+
+          <div class="form-group">
+            <label for="first_name">First name</label>
+            <input id="first_name" name="first_name" type="text" maxlength="50">
+          </div>
+
+          <div class="form-group">
+            <label for="last_name">Last name</label>
+            <input id="last_name" name="last_name" type="text" maxlength="50">
+          </div>
+
+          <div class="form-group">
+            <label for="contact_number">Contact number</label>
+            <input id="contact_number" name="contact_number" type="tel" maxlength="20" placeholder="09XX-XXX-XXXX">
+          </div>
+
+          <div class="form-group">
+            <label for="address">Address</label>
+            <input id="address" name="address" type="text" maxlength="255">
+          </div>
+
+          <div class="form-group">
+            <label for="involvement_description">Involvement</label>
+            <input id="involvement_description" name="involvement_description" type="text" maxlength="255" placeholder="Role or involvement in the incident">
+          </div>
+        </div>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

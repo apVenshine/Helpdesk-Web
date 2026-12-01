@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaints — Barangay Helpdesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="brand-group">
+        <span class="brand-logo" aria-hidden="true">BH</span>
+        <a href="list.html" class="brand">Barangay Helpdesk</a>
+      </div>
+      <div class="nav-links">
+        <a href="list.html">DASHBOARD</a>
+        <a href="list.html" class="active">COMPLAINTS</a>
+        <a href="list.html">REQUESTS</a>
+        <a href="list.html">SEARCH</a>
+        <a href="list.html">RESIDENTS</a>
+        <a href="form.html">+ FILE COMPLAINT</a>
+      </div>
+      <div class="user-controls">
+        <span class="user-badge">Pedro Santos (Staff)</span>
+        <a href="list.html" class="btn-sm">LOG OUT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>COMPLAINTS</h1>
+      <p class="page-subtitle">Showing 6 sample rows from <code>complaint</code> in <code>database/seed.sql</code>.</p>
+    </div>
+
+    <section class="filter-bar" aria-label="Search and filter complaints">
+      <div class="filter-field">
+        <label for="search-query">Search</label>
+        <input id="search-query" type="text" placeholder="SEARCH (ID, resident, title)">
+      </div>
+      <div class="filter-field">
+        <label for="status-filter">Status</label>
+        <select id="status-filter">
+          <option value="">STATUS: ALL</option>
+          <option value="Submitted">Submitted</option>
+          <option value="Under Review">Under Review</option>
+          <option value="In Progress">In Progress</option>
+          <option value="Resolved">Resolved</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+          <option value="">CATEGORY: ALL</option>
+          <option value="Noise Complaint">Noise Complaint</option>
+          <option value="Property Dispute">Property Dispute</option>
+          <option value="Peace and Order">Peace and Order</option>
+        </select>
+      </div>
+      <button type="button" class="btn-primary">SEARCH</button>
+    </section>
+
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>TITLE</th>
+            <th>RESIDENT</th>
+            <th>CATEGORY</th>
+            <th>ASSIGNED TO</th>
+            <th>STATUS</th>
+            <th>SUBMITTED</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="ID">1</td>
+            <td data-label="TITLE">Noise Complaint</td>
+            <td data-label="RESIDENT">Dela Cruz</td>
+            <td data-label="CATEGORY">Noise Complaint</td>
+            <td data-label="ASSIGNED TO">Santos</td>
+            <td data-label="STATUS"><span class="status-badge status-progress">Under Review</span></td>
+            <td data-label="SUBMITTED">2026-03-15</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+          <tr>
+            <td data-label="ID">2</td>
+            <td data-label="TITLE">Property Dispute</td>
+            <td data-label="RESIDENT">Reyes</td>
+            <td data-label="CATEGORY">Property Dispute</td>
+            <td data-label="ASSIGNED TO">Garcia</td>
+            <td data-label="STATUS"><span class="status-badge status-progress">In Progress</span></td>
+            <td data-label="SUBMITTED">2026-03-16</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+          <tr>
+            <td data-label="ID">3</td>
+            <td data-label="TITLE">Disturbance</td>
+            <td data-label="RESIDENT">Dela Cruz</td>
+            <td data-label="CATEGORY">Peace and Order</td>
+            <td data-label="ASSIGNED TO">Santos</td>
+            <td data-label="STATUS"><span class="status-badge">Submitted</span></td>
+            <td data-label="SUBMITTED">2026-03-18</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+          <tr>
+            <td data-label="ID">4</td>
+            <td data-label="TITLE">Loud karaoke at night</td>
+            <td data-label="RESIDENT">Garcia</td>
+            <td data-label="CATEGORY">Noise Complaint</td>
+            <td data-label="ASSIGNED TO">Garcia</td>
+            <td data-label="STATUS"><span class="status-badge status-progress">Under Review</span></td>
+            <td data-label="SUBMITTED">2026-03-20</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+          <tr>
+            <td data-label="ID">5</td>
+            <td data-label="TITLE">Fence on the boundary</td>
+            <td data-label="RESIDENT">Torres</td>
+            <td data-label="CATEGORY">Property Dispute</td>
+            <td data-label="ASSIGNED TO">Santos</td>
+            <td data-label="STATUS"><span class="status-badge status-progress">In Progress</span></td>
+            <td data-label="SUBMITTED">2026-03-20</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+          <tr>
+            <td data-label="ID">6</td>
+            <td data-label="TITLE">Disturbance near the court</td>
+            <td data-label="RESIDENT">Reyes</td>
+            <td data-label="CATEGORY">Peace and Order</td>
+            <td data-label="ASSIGNED TO">Unassigned</td>
+            <td data-label="STATUS"><span class="status-badge">Submitted</span></td>
+            <td data-label="SUBMITTED">2026-03-22</td>
+            <td data-label="ACTIONS"><a href="form.html" class="btn-sm">VIEW</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-footer">
+      <span>Showing 6 of 6 complaints</span>
+      <div class="pagination" aria-label="Pagination">
+        <a href="list.html" class="page-num active">1</a>
+      </div>
+    </div>
+
+    <section class="empty-state-box" aria-label="Empty state preview">
+      <div>
+        <h2>No complaints found.</h2>
+        <p>Try a different search or clear the filters.</p>
+      </div>
+      <a href="list.html" class="btn-secondary">CLEAR FILTERS</a>
+    </section>
+  </main>
+</body>
+</html>
